@@ -1,0 +1,68 @@
+Ref,Legacy token,Action,New mapping,FTN Dark,FTN Light,Note
+M-7,--content-on-active,Change,color/content/primary-inverted,#000000,#FFFFFF,Text on content-active. October target gave black on violet in FTN Light.
+M-3,--overlay-gradient,Change,"legacy gradient: linear-gradient(0deg, black 40% to transparent), dark at the bottom",gradient,gradient,Keep the legacy gradient. The NDS one is reversed (dark at the top).
+M-1,--overlay-scrim,Change,color/overlay/scrim at 65%,#000000 @65%,#000000 @65%,Keep the 65% alpha. The October mapper made it solid black.
+M-5,--border-brand,Implement,color/border/brand,#FFDB01,#5507DA,The October mapper approximated it with surface/brand.
+M-4,--border-offer-badge,Implement,color/border/offer-badge,#C8E651,#798B31,Not implemented by the October mapper.
+M-2,--content-live,Implement,color/content/mk-content-live,#17CF2F,#17CF2F,The October mapper used yellow. Use the October target (green).
+M-4,--content-offer-card-badge,Implement,color/content/offer-badge,#C8E651,#566222,Not implemented by the October mapper.
+M-4,--content-offer-card-badge-active,Implement,color/content/on-offer-badge,#000000,#FFFFFF,"Not implemented by the October mapper. FTN Light: white, pending a library change."
+M-4,--surface-offer-card-badge,Implement,color/surface/offer-badge,#C8E651,#566222,"Not implemented by the October mapper. FTN Light filled badge: lime/30, pending a library change."
+M-4,--surface-offer-card-time-badge,Implement,color/surface/mk-offfer-card-time-badge,#FFFFFF @4%,#FFFFFF,Not implemented by the October mapper.
+M-9,--border-alpha-white-10,Map (was retire),color/border/alpha-10 at 10%,#FFFFFF @10%,#000000 @10%,"Still used (time badge, betslip history). Same values."
+M-9,--border-alpha-white-20,Map (was retire),color/border/alpha-20 at 20%,#FFFFFF @20%,#000000 @20%,Same values.
+M-9,--border-brand_hover,Map (was retire),color/surface-hover/brand,#FFDE14,#F1CF00,Still used (outcome button hover).
+,--content-active-alpha-30,Map (was retire),color/content/active at 30%,#FFDB01 @30%,#5507DA @30%,Already mapped by the October mapper.
+M-9,--content-form-label-text,Map (was retire),color/content/form-label-text,#FFFFFF,#FFFFFF,"Still used (on-banner buttons, chat, offer app). Same values."
+,--content-on-content-primary,Map (was retire),color/content/on-content-primary,#FFFFFF,#000000,Already mapped by the October mapper. Same values.
+M-9,--gm-background-base,Map (was retire),color/background/gm-base,#18181E,#B0B0C0,Already mapped by the October mapper.
+M-9,--gm-border-base,Map (was retire),color/border/gm-base,#141419,#8888A0,"Still used (chat thread, betslip)."
+,--surface-brand-alpha-30,Map (was retire),color/surface/brand at 30%,#FFDB01 @30%,#FFDB01 @30%,Production name of the October typo row sruface-brand-alpha-30.
+,--surface-input-active,Map (was retire),color/surface/input,#141419,#EBEBEF,Already mapped by the October mapper.
+M-9,--surface-input-inactive,Map (was retire),color/surface/input,#141419,#EBEBEF,Still used (old switch).
+M-9,--surface-input-text-inactive,Map (was retire),color/surface/input-text-inactive,#64647D,#B0B0C0,"Still used (old switch track, segment tabs)."
+M-9,--background-ako-bottom,Add,color/surface/secondary,#18181E,#F3F3F5,AKO cards.
+M-9,--background-ako-hub-bottom,Add,color/surface/secondary,#18181E,#F3F3F5,"AKO hub cards, ticket arena."
+M-9,--community-hover,Add,color/surface-hover/panel,#2F2F39,#F5F5F5,Community cards.
+M-9,--primary-70,Add,color/surface/primary at 70%,#22222A @70%,#FFFFFF @70%,Glassmorphic dialog footer (70%).
+,--color-black,Add,color/content/perma-black,#000000,#000000,"Legacy alias, already in the October mapper."
+M-8,--color-border-mk-border-offer-badge,Add,color/border/offer-badge,#C8E651,#798B31,"feg-tokens repo name, not in Figma. Alias it."
+,--color-btn-on-negative,Add,color/content/on-negative,#FFFFFF,#FFFFFF,"Legacy alias, already in the October mapper."
+,--color-btn-on-positive,Add,color/content/on-positive,#FFFFFF,#FFFFFF,"Legacy alias, already in the October mapper."
+,--color-btn-on-primary,Add,color/content/on-brand,#000000,#000000,"Legacy alias, already in the October mapper."
+M-8,--color-content-mk-content-offer-card-badge,Add,color/content/offer-badge,#C8E651,#566222,"feg-tokens repo name, not in Figma. Alias it."
+M-8,--color-content-mk-content-offer-card-badge-active,Add,color/content/on-offer-badge,#000000,#FFFFFF,"feg-tokens repo name, not in Figma. Alias it."
+,--color-highlight,Add,color/surface/brand,#FFDB01,#FFDB01,"Legacy alias, already in the October mapper."
+,--color-info,Add,color/meaning/info,#1661C4,#1661C4,"Legacy alias, already in the October mapper."
+,--color-negative,Add,color/meaning/negative,#C42D16,#C42D16,"Legacy alias, already in the October mapper."
+,--color-positive,Add,color/meaning/positive,#0E7C1D,#0E7C1D,"Legacy alias, already in the October mapper."
+,--color-primary,Add,color/surface/brand,#FFDB01,#FFDB01,"Legacy alias, already in the October mapper."
+,--color-primary--darker,Add,color/surface/brand-dark,#E8B20B,#E8B20B,"Legacy alias, already in the October mapper."
+,--color-primary-contrast-text,Add,color/content/on-brand,#000000,#000000,"Legacy alias, already in the October mapper."
+,--color-scoreboard-highlight,Add,color/surface/brand,#FFDB01,#FFDB01,"Legacy alias, already in the October mapper."
+,--color-secondary,Add,color/surface/brand,#FFDB01,#FFDB01,"Legacy alias, already in the October mapper."
+,--color-secondary--darker,Add,color/surface/brand-dark,#E8B20B,#E8B20B,"Legacy alias, already in the October mapper."
+M-8,--color-surface-mk-surface-offer-card-badge,Add,color/surface/offer-badge,#C8E651,#566222,"feg-tokens repo name, not in Figma. Alias it."
+,--color-white,Add,color/content/perma-white,#FFFFFF,#FFFFFF,"Legacy alias, already in the October mapper."
+A-1,--background-base,Scoped override,color/surface/secondary #18181E,,,"Ticket arena cards (.arena-record), used as a card fill (Dark)"
+B-3,--gm-border-base,Scoped override,color/border/primary #0E0E11,,,"Betslip history detail, line under each leg in the left panel (Dark)"
+C-1,--gm-border-base,Scoped override,"color/border/alpha-20 (white 20% Dark, black 20% Light)",,,"Community chat (.chat-forum-root): thread connector lines, curved corner, chat input top border (Both themes, all brands)"
+L-1,--color-secondary-text,Scoped override,"color/content/tertiary (Dark #B0B0C0, Light #64647D)",,,"Login dialog, for example the locked-account icon (production value is EMPTY in CP and PSK Dark) (Both themes, all brands)"
+L-2,--color-primary,Scoped override,"Line color/content/secondary, link color/content/active. Do not use --color-primary for text.",,,"Login 2FA / phone verification SMS resend line (Both themes, all brands)"
+M-7,--content-on-active,Scoped override,color/content/primary-inverted,,,"Text on the bg-content-active / f-bg-content-active / u-bg-content-active utility classes (Both themes, all brands)"
+M-11,--border-tertiary,Scoped override,transparent at rest,,,"Mooncake secondary button .fortuna-button--secondary (Dark, all brands)"
+M-12,--surface-action-regular,Scoped override,color/content/disabled #64647D,,,"Mooncake switch, off state: knob (Dark, all brands)"
+M-12,--surface-input,Scoped override,color/surface/panel #292933,,,"Mooncake switch, off state: track (Dark, all brands)"
+M-13,--color-primary,Scoped override,"color/content/active (FTN Dark #FFDB01, FTN Light #5507DA, CP Dark #FFEC00, CP Light #D2252A, PSK Dark #75A6FF, PSK Light #1752BF). Fills keep surface/brand.",,,"Text: .text-color-primary, .f-text-color-primary and hover/visited variants (my-account links and others) (Both themes, all brands)"
+M-14,--content-disabled,Scoped override,color/content/tertiary #B0B0C0,,,"Disabled Mooncake button .fortuna-button--disabled (text and border) (Dark, all brands)"
+M-15,--positive,Scoped override,color/content/money #35E94D (fills keep meaning/positive),,,"Positive green used as text: .text-positive, .text-meaning-positive, .f-text-positive (Dark, all brands)"
+O-2,--border-tertiary,Scoped override,"transparent (hover, raised/lowered and selected keep their own borders)",,,"Odds and CTA buttons at rest: odds-button2, ako-card-odd, player props outcome-button (Dark, all brands)"
+O-4,--surface-secondary,Scoped override,color/background/base #0E0E11,,,Bars inside match cards (.fixture-card) (Dark)
+O-6,--border-brand_hover,Scoped override,color/content/active (violet #5507DA),,,Player props outcome-button hover border (FTN Light)
+O-6,--surface-selected-hover,Scoped override,color/content/active (violet #5507DA),,,Odds button hover border (FTN Light)
+O-7,--surface-action-regular,Scoped override,"Background color/content/primary, arrow color/content/primary-inverted",,,"Carousel and hero banner arrow buttons (design change, not caused by the migration) (Both themes, all brands)"
+Q-1,--background-progress-bar,Scoped override,color/border/alpha-20,,,"MatchMaster quiz card progress track (Dark, all brands)"
+Q-1,--content-disabled,Scoped override,"Background color/content/tertiary, text color/content/primary-inverted (Dark #B0B0C0 / black, Light #64647D / white)",,,"MatchMaster disabled quiz button (uses content-disabled as a background) (Both themes, all brands)"
+S-1,--surface-secondary,Scoped override,color/surface/panel #292933,,,Swipe & Bet betslip card and its legs (Dark)
+U-1,--border-secondary,Scoped override,color/border/alpha-10 (about #292929 on #121212),,,User profile app: profile frame and statistics cards (Dark)
+U-2,--surface-brand--hover,Scoped override,color/surface/brand at 35%,,,"User profile statistics charts, second series (hover token used as a chart colour) (Both themes, all brands)"
